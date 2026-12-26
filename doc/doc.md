@@ -1,6 +1,6 @@
 # demo-swift-firebase-messaging - Documentation
 
-Last updated: 2026-10-26
+Last updated: 2026-12-26
 
 > Back to [README](../README.md)
 
@@ -47,7 +47,7 @@ Then add the file to the `firebase-messaging-ios` target in Xcode. `AppDelegate`
 
 ### Realtime Database Rules (Example)
 
-The app reads and writes only after sign-in, so the minimum rule requires an authenticated user:
+The app reads and writes only after sign-in, so the minimum rule requires an authenticated user. This rule lets any signed-in user read and write all data, so use it for testing only:
 
 ```json
 {
@@ -74,10 +74,10 @@ xcodebuild \
 
 ### Advanced: Messaging Between Two Accounts
 
-1. Create account A on the signup screen (email, password, name, and an avatar)
+1. Create account A on the signup screen (avatar, name, email, and password)
 2. Sign up account B on another device or simulator
-3. Account A opens the QR code from the bottom menu; account B opens the scanner (physical device), scans it, and adds A as a friend on the profile screen
-4. Open the chat room from the friend list and send a message; both chat lists update the last message and time in real time
+3. Account A opens the QR code from the bottom menu of the Account tab; account B opens the scanner from the Friends tab (physical device), scans it, and adds A as a friend on the profile screen
+4. Open the chat room from the friend list and send a message; both chat lists update the last message in real time
 5. Archive the conversation from the chat room to move it to the archive list; a new message from either side unarchives it
 
 ### Screens

@@ -1,6 +1,6 @@
 # demo-swift-firebase-messaging - 架構
 
-最後更新：2026-10-26
+最後更新：2026-12-26
 
 > 返回 [README](./README.zh.md)
 
