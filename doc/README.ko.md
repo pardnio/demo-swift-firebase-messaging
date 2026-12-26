@@ -3,6 +3,9 @@
 > [!NOTE]
 > 이 README는 [SKILL](https://github.com/agenvoy/skill-readme-generate)로 생성되었습니다.
 
+> [!WARNING]
+> **2026-10-30에 보관 처리되었습니다.** demo-swift-firebase-messaging은 더 이상 유지보수되지 않습니다. 소스 코드는 GitHub에 남아 있지만 새 기능, 버그 수정, 보안 업데이트는 배포되지 않으며 issue와 pull request도 더 이상 받지 않습니다.
+
 ***
 
 <p align="center">
